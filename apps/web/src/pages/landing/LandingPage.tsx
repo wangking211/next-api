@@ -271,6 +271,12 @@ export default function LandingPage() {
             <Link to="/login">{t('landing.nav.signIn')}</Link>
           </div>
         </div>
+        {/* 备案号：工信部要求首页底部可见并链接至备案官网，位置与文案不可随意改动 */}
+        <div className="lp-container lp-footer-beian">
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer">
+            粤ICP备2025497212号
+          </a>
+        </div>
       </footer>
     </div>
   );
