@@ -28,7 +28,7 @@ export function LogoText({ onDark = false }: { onDark?: boolean }) {
   return (
     <>
       <Logo size={24} onDark={onDark} />
-      <span>AI Gateway</span>
+      <span>小铺云</span>
     </>
   );
 }

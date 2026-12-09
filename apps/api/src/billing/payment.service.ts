@@ -135,7 +135,7 @@ export class PaymentService {
       wayCode: code,
       amount: amountCents,
       currency: 'cny',
-      subject: `AI Gateway 充值 ¥${(amountCents / 100).toFixed(2)}`,
+      subject: `小铺云 充值 ¥${(amountCents / 100).toFixed(2)}`,
       body: `充值 ${credits} 积分`,
       notifyUrl: cfg.notifyUrl,
       reqTime: formatReqTime(new Date()),

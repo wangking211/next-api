@@ -1,6 +1,6 @@
 import type { MailLocale, MailPurpose, VerificationMail } from './mail.service';
 
-const BRAND = 'AI Gateway';
+const BRAND = '小铺云';
 
 /** 主题行（各语言共用品牌前缀，便于用户在收件箱里一眼识别） */
 function subject(purpose: MailPurpose, locale: MailLocale): string {
@@ -15,12 +15,7 @@ function subject(purpose: MailPurpose, locale: MailLocale): string {
 }
 
 /** 纯文本正文（不依赖 HTML 渲染的邮件客户端也能读） */
-function text(
-  code: string,
-  purpose: MailPurpose,
-  locale: MailLocale,
-  ttlMinutes: number,
-): string {
+function text(code: string, purpose: MailPurpose, locale: MailLocale, ttlMinutes: number): string {
   if (locale === 'en') {
     const lead =
       purpose === 'register'
@@ -44,11 +39,11 @@ function text(
   const lead =
     purpose === 'register'
       ? zh
-        ? '你正在註冊 AI Gateway 帳號，請使用下方驗證碼完成郵箱驗證：'
-        : '你正在注册 AI Gateway 账号，请使用下方验证码完成邮箱验证：'
+        ? '你正在註冊 小鋪雲 帳號，請使用下方驗證碼完成郵箱驗證：'
+        : '你正在注册 小铺云 账号，请使用下方验证码完成邮箱验证：'
       : zh
-        ? '你正在找回 AI Gateway 帳號密碼，請使用下方驗證碼繼續：'
-        : '你正在找回 AI Gateway 账号密码，请使用下方验证码继续：';
+        ? '你正在找回 小鋪雲 帳號密碼，請使用下方驗證碼繼續：'
+        : '你正在找回 小铺云 账号密码，请使用下方验证码继续：';
   return [
     '你好，',
     '',
@@ -66,12 +61,7 @@ function text(
 }
 
 /** HTML 正文：大号验证码 + 有效期与安全提示 */
-function html(
-  code: string,
-  purpose: MailPurpose,
-  locale: MailLocale,
-  ttlMinutes: number,
-): string {
+function html(code: string, purpose: MailPurpose, locale: MailLocale, ttlMinutes: number): string {
   const en = locale === 'en';
   const zh = locale === 'zh-Hant';
   const title = en

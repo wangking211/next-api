@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
-const BASE = 'AI Gateway';
+const BASE = '小铺云';
 
 /** 设置 document.title；SPA 全局没有 <title> 管理库，进入页面时统一调用 */
 export default function useDocumentTitle(title?: string) {

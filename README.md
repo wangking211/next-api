@@ -1,4 +1,4 @@
-# AI Gateway（AI API 中转站）
+# 小铺云（AI API 中转站）
 
 多模型、多服务商 AI API 网关，支持用户注册、自助管理 API Key、BYOK 与平台托管混合渠道、调用用量统计。
 

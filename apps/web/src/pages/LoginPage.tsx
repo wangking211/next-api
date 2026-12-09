@@ -241,7 +241,7 @@ export default function LoginPage() {
       <aside className="auth-brand">
         <Link to="/" className="lp-logo" style={{ color: 'var(--ink-text)' }}>
           <Logo size={26} onDark />
-          <span>AI Gateway</span>
+          <span>小铺云</span>
         </Link>
 
         <div>
@@ -266,7 +266,7 @@ export default function LoginPage() {
         </div>
 
         <div className="auth-brand-foot">
-          © {new Date().getFullYear()} AI Gateway · <Link to="/">{t('auth.brand.backHome')}</Link>
+          © {new Date().getFullYear()} 小铺云 · <Link to="/">{t('auth.brand.backHome')}</Link>
         </div>
       </aside>
 
@@ -275,7 +275,7 @@ export default function LoginPage() {
         <div className="auth-card">
           <Link to="/" className="auth-mobile-brand">
             <Logo size={24} />
-            <span>AI Gateway</span>
+            <span>小铺云</span>
           </Link>
 
           <div className="auth-head">

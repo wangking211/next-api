@@ -132,7 +132,7 @@ export default function LandingPage() {
         <div className="lp-container lp-nav-inner">
           <Link to="/" className="lp-logo">
             <Logo size={24} />
-            <span>AI Gateway</span>
+            <span>小铺云</span>
           </Link>
           <nav className="lp-nav-links" aria-label={t('landing.nav.ariaLabel')}>
             {NAV_LINKS(t).map((l) => (
@@ -262,7 +262,7 @@ export default function LandingPage() {
         <div className="lp-container lp-footer-inner">
           <div className="lp-logo" style={{ color: 'var(--text-2)', fontWeight: 500 }}>
             <Logo size={22} />
-            <span>© {new Date().getFullYear()} AI Gateway</span>
+            <span>© {new Date().getFullYear()} 小铺云</span>
           </div>
           <div className="lp-footer-links">
             <a href="#features">{t('landing.nav.features')}</a>

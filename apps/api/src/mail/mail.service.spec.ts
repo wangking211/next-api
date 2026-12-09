@@ -80,19 +80,19 @@ describe('SmtpMailService 投递', () => {
     await s.sendVerificationCode('a@b.com', MAIL);
 
     expect(sendMail).toHaveBeenCalledWith(
-      expect.objectContaining({ from: 'AI Gateway <no-reply@smtp.example.com>' }),
+      expect.objectContaining({ from: '小铺云 <no-reply@smtp.example.com>' }),
     );
   });
 
   it('投递成功：带 from/to/subject/text/html', async () => {
     const sendMail = jest.fn().mockResolvedValue({});
-    const s = svc({ SMTP_HOST: 'h', MAIL_FROM: 'AI Gateway <no-reply@x.com>' }, { sendMail });
+    const s = svc({ SMTP_HOST: 'h', MAIL_FROM: '小铺云 <no-reply@x.com>' }, { sendMail });
 
     await s.sendVerificationCode('a@b.com', MAIL);
 
     expect(sendMail).toHaveBeenCalledWith(
       expect.objectContaining({
-        from: 'AI Gateway <no-reply@x.com>',
+        from: '小铺云 <no-reply@x.com>',
         to: 'a@b.com',
         subject: expect.stringContaining('注册验证码'),
         text: expect.stringContaining('123456'),

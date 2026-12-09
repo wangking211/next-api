@@ -24,8 +24,7 @@ export class SmtpMailService extends MailService {
     this.enabled = Boolean(host) && !off;
     // 发件人：优先 MAIL_FROM，未填则用主机名推一个 no-reply（仅本地开发会出现这种情况）
     this.from =
-      config.get<string>('MAIL_FROM')?.trim() ||
-      `AI Gateway <no-reply@${host ?? 'localhost'}>`;
+      config.get<string>('MAIL_FROM')?.trim() || `小铺云 <no-reply@${host ?? 'localhost'}>`;
 
     if (!this.enabled || !host) return;
 

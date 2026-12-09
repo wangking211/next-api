@@ -156,7 +156,7 @@ async function bootstrap() {
   const swaggerFlag = config.get<string>('SWAGGER_ENABLED', '').trim();
   if (swaggerFlag === 'true' || (swaggerFlag !== 'false' && !isProd)) {
     const swaggerConfig = new DocumentBuilder()
-      .setTitle('AI Gateway API')
+      .setTitle('小铺云 API')
       .setDescription(
         '控制台 API（/api/**，JWT Bearer）与 OpenAI 兼容网关（/v1/**，sk- API Key）。' +
           '网关端点支持 Authorization: Bearer sk-... 与 x-api-key: sk-... 两种鉴权。',
@@ -169,7 +169,7 @@ async function bootstrap() {
       .build();
     const swaggerDocument = SwaggerModule.createDocument(app, swaggerConfig);
     SwaggerModule.setup('api/docs', app, swaggerDocument, {
-      customSiteTitle: 'AI Gateway API Docs',
+      customSiteTitle: '小铺云 API Docs',
       swaggerOptions: {
         persistAuthorization: true,
         deepLinking: true,

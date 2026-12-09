@@ -85,7 +85,7 @@ export default function AppLayout() {
       (selectedKey === '/channels' && !isAdmin
         ? t('layout.title.myChannels')
         : pageTitles[selectedKey]) ?? t('layout.title.fallback');
-    document.title = `${title} · AI Gateway`;
+    document.title = `${title} · 小铺云`;
   }, [selectedKey, isAdmin, t]);
 
   const items = [
@@ -129,7 +129,7 @@ export default function AppLayout() {
         <div className="app-brand">
           <Link to="/" className="app-brand-link">
             <Logo size={22} onDark />
-            <span>AI Gateway</span>
+            <span>小铺云</span>
           </Link>
         </div>
         <Menu
