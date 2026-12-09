@@ -717,16 +717,18 @@ body {
   color: var(--brand-600);
 }
 
-.lp-footer-beian {
-  margin-top: 18px;
-  text-align: center;
+.lp-footer-brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
 }
 
-.lp-footer-beian a {
+.lp-footer-icp {
   color: var(--text-3);
 }
 
-.lp-footer-beian a:hover {
+.lp-footer-icp:hover {
   color: var(--brand-600);
 }
 
